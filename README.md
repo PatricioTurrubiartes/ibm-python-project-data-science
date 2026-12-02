@@ -34,3 +34,5 @@ Do a company's stock price and its revenue follow the same trend? How different 
 - Calculate the correlation between revenue and price instead of judging it only visually.
 
 *Completed as part of the IBM Data Science Professional Certificate (Course 5).*
+---
+**Author:** Patricio Turrubiartes | [LinkedIn](https://www.linkedin.com/in/patricio-gonzalez-turrubiartes)
